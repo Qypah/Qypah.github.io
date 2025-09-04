@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landing Page</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <!-- AOS CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-danger navbar-dark fixed-top" data-aos="fade-down">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Raxy.com</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active fs-4" href="#home" >Home</a></li>
+          <li class="nav-item"><a class="nav-link fs-4" href="#profile">Profile</a></li>
+          <li class="nav-item"><a class="nav-link fs-4" href="#skills">Skill</a></li>
+          <li class="nav-item"><a class="nav-link fs-4" href="#project">Project</a></li>
+          <li class="nav-item"><a class="nav-link fs-4" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Text -->
+  <div class="container-fluid hero py-5 mt-4">
+    <div class="container text-center" data-aos="fade-up">
+      <h4 class="display-5">Selamat Datang di web <span class="text-danger">Raxy.com</span></h4>
+      <p class="lead">"At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. 
+        Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. 
+        Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat."</p>
+    </div>
+  </div>
+
+  <!-- Profile Section -->
+  <section class="profile py-5" id="profile">
+    <div class="container">
+      <div class="text-center mt-5" data-aos="fade-up">
+        <h4 class="fs-2">My <span class="text-danger">Profile</span></h4>
+        <p class="fs-4">Lorem ipsum dolor sit amet consectetur adipisicing elit.At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. 
+        Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. 
+        Itaque earum rerum hic tenetur a sapiente delectus</p>
+      </div>
+      <div class="row pt-4">
+        <div class="col-md-6" data-aos="fade-right">
+          <img src="asset/sad.jpeg" class="img-fluid rounded shadow" alt="Profile img">
+        </div>
+        <div class="col-md-6 d-flex align-items-center" data-aos="fade-left">
+          <div>
+            <h5 class="fw-bold">Raksi Gyan Faqih</h5>
+            <p class="text-muted">Cita Cita Naik Immortal</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Project Section -->
+<section class="project py-5 bg-light" id="project">
+  <div class="container text-center mt-5" data-aos="fade-up">
+    <h4 class="fs-1">My <span class="text-danger">Project</span></h4>
+    <p>Ini adalah beberapa project yang sudah saya buat</p>
+    <div class="row pt-4 g-4">
+      
+      <!-- Project 1 -->
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="card shadow-sm h-100">
+          <img src="asset/Pinterest.jpeg" class="card-img-top project-img" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title">Project 1</h5>
+            <p class="card-text"></p>
+            <a href="#" class="btn btn-primary">Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card shadow-sm h-100">
+          <img src="asset/dok.jpeg" class="card-img-top project-img" alt="Project 2">
+          <div class="card-body">
+            <h5 class="card-title">Project 2</h5>
+            <p class="card-text"></p>
+            <a href="#" class="btn btn-primary">Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+        <div class="card shadow-sm h-100">
+          <img src="asset/dos.jpeg" class="card-img-top project-img" alt="Project 3">
+          <div class="card-body">
+            <h5 class="card-title">Project 3</h5>
+            <p class="card-text"></p>
+            <a href="#" class="btn btn-primary">Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="600">
+        <div class="card shadow-sm h-100">
+          <img src="asset/sod.jpeg" class="card-img-top project-img" alt="Project 4">
+          <div class="card-body">
+            <h5 class="card-title">Project 4</h5>
+            <p class="card-text"></p>
+            <a href="#" class="btn btn-primary">Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="800">
+        <div class="card shadow-sm h-100">
+          <img src="asset/sad.jpeg" class="card-img-top project-img" alt="Project 5">
+          <div class="card-body">
+            <h5 class="card-title">Project 5</h5>
+            <p class="card-text"></p>
+            <a href="#" class="btn btn-primary">Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="800">
+        <div class="card shadow-sm h-100">
+          <img src="asset/sok.jpeg" class="card-img-top project-img" alt="Project 5">
+          <div class="card-body">
+            <h5 class="card-title">Project 5</h5>
+            <p class="card-text"></p>
+            <a href="#" class="btn btn-primary">Detail</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-5">
+    <div class="container text-center fs-1 mt-5" data-aos="fade-up">
+      <h3 class="display-5">My <span class="text-danger">Skills</span></h3>
+      <p class="text-muted">Kemampuan yang saya kuasai.</p>
+      <div class="row pt-3">
+        <div class="col-md-3" data-aos="flip-left" data-aos-delay="150">
+          <i class="fa-solid fa-utensils fa-2x mb-2"></i>
+          <p>Madang</p>
+        </div>
+        <div class="col-md-3" data-aos="flip-left" data-aos-delay="300">
+          <i class="fa-solid fa-bed fa-2x mb-2"></i>
+          <p>Turu</p>
+        </div>
+        <div class="col-md-3" data-aos="flip-left" data-aos-delay="450">
+          <i class="fa-solid fa-mug-hot fa-2x mb-2"></i>
+          <p>Ngopi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container" data-aos="fade-up">
+      <h3 class="display-5"><span class="text-danger">My</span> Contact</h3>
+      <p class="text-muted">Silakan hubungi saya melalui form berikut.</p>
+      <div class="row">
+        <div class="col-md-6" data-aos="fade-right">
+          <div class="mb-3">
+            <label for="email" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="email" placeholder="name@example.com">
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Pesan</label>
+            <textarea class="form-control" id="message" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-warning">Kirim</button>
+        </div>
+        <div class="col-md-6" data-aos="fade-left">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3369.2860604383523!2d106.96354056878249!3d-6.332850259211057!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNsKwMTknNTguNCJTIDEwNsKwNTcnNTIuNSJF!5e1!3m2!1sid!2sid!4v1756960117602!5m2!1sid!2sid" 
+          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  
+  <svg id="wave" style="transform:rotate(0deg); transition: 0.3s" viewBox="0 0 1440 240" version="1.1" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="sw-gradient-0" x1="0" x2="0" y1="1" y2="0"><stop stop-color="rgba(225.316, 54.773, 0, 1)" offset="0%"></stop><stop stop-color="rgba(197.995, 141.356, 16.155, 1)" offset="100%"></stop></linearGradient></defs><path style="transform:translate(0, 0px); opacity:1" fill="url(#sw-gradient-0)" d="M0,48L20,56C40,64,80,80,120,96C160,112,200,128,240,148C280,168,320,192,360,188C400,184,440,152,480,124C520,96,560,72,600,64C640,56,680,64,720,76C760,88,800,104,840,100C880,96,920,72,960,76C1000,80,1040,112,1080,132C1120,152,1160,160,1200,172C1240,184,1280,200,1320,208C1360,216,1400,216,1440,204C1480,192,1520,168,1560,164C1600,160,1640,176,1680,164C1720,152,1760,112,1800,96C1840,80,1880,88,1920,96C1960,104,2000,112,2040,104C2080,96,2120,72,2160,60C2200,48,2240,48,2280,64C2320,80,2360,112,2400,120C2440,128,2480,112,2520,88C2560,64,2600,32,2640,48C2680,64,2720,128,2760,128C2800,128,2840,64,2860,32L2880,0L2880,240L2860,240C2840,240,2800,240,2760,240C2720,240,2680,240,2640,240C2600,240,2560,240,2520,240C2480,240,2440,240,2400,240C2360,240,2320,240,2280,240C2240,240,2200,240,2160,240C2120,240,2080,240,2040,240C2000,240,1960,240,1920,240C1880,240,1840,240,1800,240C1760,240,1720,240,1680,240C1640,240,1600,240,1560,240C1520,240,1480,240,1440,240C1400,240,1360,240,1320,240C1280,240,1240,240,1200,240C1160,240,1120,240,1080,240C1040,240,1000,240,960,240C920,240,880,240,840,240C800,240,760,240,720,240C680,240,640,240,600,240C560,240,520,240,480,240C440,240,400,240,360,240C320,240,280,240,240,240C200,240,160,240,120,240C80,240,40,240,20,240L0,240Z"></path><defs><linearGradient 
+    id="sw-gradient-1" x1="0" x2="0" y1="1" y2="0"><stop stop-color="rgba(113.754, 53.639, 34.332, 1)" offset="0%"></stop><stop stop-color="rgba(255, 198.2, 72.641, 1)" offset="100%"></stop></linearGradient></defs><path style="transform:translate(0, 50px); opacity:0.9" fill="url(#sw-gradient-1)" d="M0,192L20,164C40,136,80,80,120,60C160,40,200,56,240,56C280,56,320,40,360,36C400,32,440,40,480,72C520,104,560,160,600,188C640,216,680,216,720,188C760,160,800,104,840,96C880,88,920,128,960,124C1000,120,1040,72,1080,56C1120,40,1160,56,1200,60C1240,64,1280,56,1320,44C1360,32,1400,16,1440,32C1480,48,1520,96,1560,128C1600,160,1640,176,1680,164C1720,152,1760,112,1800,96C1840,80,1880,88,1920,92C1960,96,2000,96,2040,108C2080,120,2120,144,2160,164C2200,184,2240,200,2280,172C2320,144,2360,72,2400,48C2440,24,2480,48,2520,84C2560,120,2600,168,2640,164C2680,160,2720,104,2760,92C2800,80,2840,112,2860,128L2880,144L2880,240L2860,240C2840,240,2800,240,2760,240C2720,240,2680,240,2640,240C2600,240,2560,240,2520,240C2480,240,2440,240,2400,240C2360,240,2320,240,2280,240C2240,240,2200,240,2160,240C2120,240,2080,240,2040,240C2000,240,1960,240,1920,240C1880,240,1840,240,1800,240C1760,240,1720,240,1680,240C1640,240,1600,240,1560,240C1520,240,1480,240,1440,240C1400,240,1360,240,1320,240C1280,240,1240,240,1200,240C1160,240,1120,240,1080,240C1040,240,1000,240,960,240C920,240,880,240,840,240C800,240,760,240,720,240C680,240,640,240,600,240C560,240,520,240,480,240C440,240,400,240,360,240C320,240,280,240,240,240C200,240,160,240,120,240C80,240,40,240,20,240L0,240Z"></path></svg>
+<footer class="text-center py-4 bg-dark text-light" data-aos="fade-up">
+    <div class="mb-3">
+      <a href="#"><i class="fa-brands fa-youtube fa-2x mx-2"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin fa-2x mx-2"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook fa-2x mx-2"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter fa-2x mx-2"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram fa-2x mx-2"></i></a>
+    </div>
+    <p class="mb-0">&copy; <span class="text-danger">Raxy.com</span> | Melayani Kebutuhan Anda - <script>document.write(new Date().getFullYear())</script></p>
+  </footer>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+      offset: 100
+    });
+  </script>
+</body>
+</html>
